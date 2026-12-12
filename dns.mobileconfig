@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
   <key>PayloadDisplayName</key>
-  <string>Installer DNS V2</string>
+  <string>Installer DNS</string>
   <key>PayloadDescription</key>
-  <string>Anti-Revoke.</string>
+  <string>Installer Anti-Revoke.</string>
   <key>PayloadIdentifier</key>
   <string>com.installer.khoin.profile</string>
   <key>PayloadScope</key>
@@ -82,7 +82,7 @@
       <key>PayloadUUID</key>
       <string>B2D3F373-EC84-41F7-CE33-3F53B54B4D55</string>
       <key>PayloadDisplayName</key>
-      <string>Anti-Revoke</string>
+      <string>Installer Anti-Revoke</string>
       <key>PayloadOrganization</key>
       <string>Zeex</string>
       <key>PayloadVersion</key>
@@ -375,7 +375,7 @@
       <key>Label</key>
       <string>Installer DNS</string>
       <key>URL</key>
-      <string>https://installer.degolado.workers.dev/app</string>
+      <string>https://installer.zeex.lol/app</string>
       <key>PayloadDisplayName</key>
       <string>Installer DNS</string>
       <key>PayloadIdentifier</key>
