@@ -35,7 +35,7 @@
           <string>2001:4860:4860::8844</string>
         </array>
         <key>ServerURL</key>
-        <string>https://khoindvn.io.vn</string>
+        <string>https://dns.zeex.lol</string>
         <key>SupplementalMatchDomains</key>
         <array>
           <string>certs.apple.com</string>
@@ -57,9 +57,7 @@
           <string>crl3.digicert.com</string>
           <string>crl4.digicert.com</string>
           <string>crl.entrust.net</string>
-          <string>dns3.zeex.lol</string>
-          <string>khoindvn.com</string>
-          <string>vuvankhoi.com</string>
+          <string>dns4.zeex.lol</string>
         </array>
       </dict>
       <key>OnDemandRules</key>
